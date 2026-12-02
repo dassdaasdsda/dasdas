@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796190109962,
+    "site": "Knifex",
+    "title": "ддос",
+    "description": "можно создавать игры через /api/group/create-coinflip с параметром {\"gameId\":1} и спамить этим т.к происходит мутация",
+    "severity": "medium",
+    "date": "2026-12-02",
+    "addedBy": "asdasdasd"
+  },
+  {
     "id": 1796189213370,
     "site": "Knifex",
     "title": "https://knifex.com/api/stats/getLatestGames/crash",

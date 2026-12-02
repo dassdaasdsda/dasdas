@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796189213370,
+    "site": "Knifex",
+    "title": "https://knifex.com/api/stats/getLatestGames/crash",
+    "description": "закрыть https://knifex.com/api/stats/getLatestGames/crash",
+    "severity": "medium",
+    "date": "2026-12-02",
+    "addedBy": "asdasdasd"
+  },
+  {
     "id": 1796187309414,
     "site": "Knifex",
     "title": "ддос",

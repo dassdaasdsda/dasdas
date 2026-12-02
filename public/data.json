@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796187309414,
+    "site": "Knifex",
+    "title": "ддос",
+    "description": "group/getLatest , get-crypto тригерр без логина тоже",
+    "severity": "medium",
+    "date": "2026-12-02",
+    "addedBy": "asdasdasd"
+  },
+  {
     "id": 1796187250179,
     "site": "Knifex",
     "title": "get /api/resources/getItem",

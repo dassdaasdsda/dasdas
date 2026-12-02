@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796187250179,
+    "site": "Knifex",
+    "title": "get /api/resources/getItem",
+    "description": "закрыть get /api/resources/getItem 100 запросов 270мб/c без логина (вектор дудосса)",
+    "severity": "medium",
+    "date": "2026-12-02",
+    "addedBy": "asdasdasd"
+  },
+  {
     "id": 1796185075313,
     "site": "Knifex",
     "title": "/api/slots/user/admin/updateCache",

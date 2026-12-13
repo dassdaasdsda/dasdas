@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797204285515,
+    "site": "Knifex",
+    "title": "get /api/items/getActual",
+    "description": "get /api/items/getActual закрыть ддос вектор",
+    "severity": "medium",
+    "date": "2026-12-13",
+    "addedBy": "ПЕРЕНЕС ВЫШЕ БОЛЕЕ ТОЧНО НАПИСАЛ"
+  },
+  {
     "id": 1797204234215,
     "site": "Knifex",
     "title": "второй админ триггер",

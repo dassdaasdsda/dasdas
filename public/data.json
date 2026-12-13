@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797204234215,
+    "site": "Knifex",
+    "title": "второй админ триггер",
+    "description": "get https://knifex.com/api/slots/user/admin/updateCache-sync закройте данный эндпоинт это другой, не которы йниже давал",
+    "severity": "medium",
+    "date": "2026-12-13",
+    "addedBy": "ПЕРЕНЕС ВЫШЕ БОЛЕЕ ТОЧНО НАПИСАЛ"
+  },
+  {
     "id": 1797201917816,
     "site": "Knifex",
     "title": "закрыть get /shop/api/resources/getItems ДЛЯ НЕАВТОРИЗОВАННЫХ ПОЛЬЗОВАТЕЛЕЙ",

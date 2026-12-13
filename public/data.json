@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797204402385,
+    "site": "Knifex",
+    "title": "get /api/cases/getCasesListDrop",
+    "description": "get /api/cases/getCasesListDrop закрыть 36кб (не так много) но передает логику rtp фктический",
+    "severity": "low",
+    "date": "2026-12-13",
+    "addedBy": "ПЕРЕНЕС ВЫШЕ БОЛЕЕ ТОЧНО НАПИСАЛ"
+  },
+  {
     "id": 1797204285515,
     "site": "Knifex",
     "title": "get /api/items/getActual",

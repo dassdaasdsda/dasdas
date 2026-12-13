@@ -1,5 +1,14 @@
 [
   {
+    "id": 1797201724256,
+    "site": "Knifex",
+    "title": "/api/billing/services/user/p2pay/createLink",
+    "description": "закрыть post /api/billing/services/user/p2pay/createLink т.к тоже вектор и советую все п2п старые закрыть которые не юзаются",
+    "severity": "medium",
+    "date": "2026-12-13",
+    "addedBy": "d3d33"
+  },
+  {
     "id": 1797201259240,
     "site": "Knifex",
     "title": "get https://knifex.com/api/additional/user-service/get/8591",
